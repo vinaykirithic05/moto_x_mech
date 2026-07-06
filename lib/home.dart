@@ -555,23 +555,18 @@ class _HomeState extends State<Home> {
     );
   }
 }
-
 class WorkshopBays extends StatefulWidget {
   const WorkshopBays({super.key});
-
   @override
   State<WorkshopBays> createState() => _WorkshopBaysState();
 }
-
 class _WorkshopBaysState extends State<WorkshopBays> {
   final ScrollController _scrollController = ScrollController();
-
   @override
   void dispose() {
     _scrollController.dispose();
     super.dispose();
   }
-
   @override
   Widget build(BuildContext context) {
     final bays = [
@@ -579,7 +574,6 @@ class _WorkshopBaysState extends State<WorkshopBays> {
       {"name": "Bay 2", "status": "Diagnostic", "vehicle": "BMW M4", "active": true},
       {"name": "Bay 3", "status": "Available", "vehicle": "Free", "active": false},
     ];
-
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
